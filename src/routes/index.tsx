@@ -27,19 +27,16 @@ import {
   ChevronDown,
 } from "lucide-react";
 import heroImg from "@/assets/hero-student-kN9VSV3.jpg";
-import whySectionVideo from "@/assets/video1.mp4";
-import testScoreImg from "@/assets/valid.jpg";
-import scoreOnLaptopImg from "@/assets/modify.jpg";
-import viewingResultsImg from "@/assets/leak.jpg";
+import whySectionImage from "@/assets/studying.jpg";
+import testScoreImg from "@/assets/test-score.jpg";
+import scoreOnLaptopImg from "@/assets/score-on-laptop-screen.jpg";
+import viewingResultsImg from "@/assets/viewing-results-on-screen.jpg";
 import writingOnPaperImg from "@/assets/writing-on-paper.jpg";
-import neupaneImg from "@/assets/neupane.jpg";
 import countryFlagsImg from "@/assets/country-flags.jpg";
-import michelleStephaniaImg from "@/assets/michelle stephania.jpg";
-import photo6007971455796186377YImg from "@/assets/photo_6007971455796186377_y.jpg";
-import princyThomasImg from "@/assets/princy thomas.jpg";
-import testimony1Img from "@/assets/testimony1.jpg";
-import michelleStephaniaPhotoImg from "@/assets/michelle stephania photo.jpg";
-import princyImg from "@/assets/Princy.jpg";
+import proof1Img from "@/assets/proof1.jpg";
+import proof2Img from "@/assets/proof2.jpg";
+import proof3Img from "@/assets/proof3.jpg";
+import proof4Img from "@/assets/proof4.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -138,7 +135,6 @@ const testimonials = [
     country: "India",
     score: "58 → 70",
     weeks: "2 hours",
-    image: neupaneImg,
     text: "The practice questions were identical to what I saw on my PTE exam. This service is a game-changer",
   },
   {
@@ -147,7 +143,6 @@ const testimonials = [
     country: "Philipines",
     score: "61 → 85+",
     weeks: "6 hours",
-    image: michelleStephaniaPhotoImg,
     text: "I was amazed at how accurate the practice questions were compared to the actual PTE exam",
   },
   {
@@ -156,12 +151,11 @@ const testimonials = [
     country: "India",
     score: "52 → 77",
     weeks: "4 hours",
-    image: princyImg,
     text: "The practice questions are exactly like the real PTE exam. I felt so well-prepared.",
   },
 ];
 
-const proofs = [michelleStephaniaImg, photo6007971455796186377YImg, princyThomasImg, testimony1Img];
+const proofs = [proof1Img, proof2Img, proof3Img, proof4Img];
 
 const accreditations = [
   "Official PTE Academic Preparation Partner",
@@ -1286,15 +1280,7 @@ function HomePage() {
             <div className="es-why-grid">
               {/* Image */}
               <div className="es-why-image-wrap">
-                <video
-                  src={whySectionVideo}
-                  autoPlay
-                  loop
-                  muted
-                  playsInline
-                  preload="metadata"
-                  aria-label="PTE success showcase video"
-                />
+                <img src={whySectionImage} alt="Student studying for the PTE exam" loading="lazy" />
 
                 <div className="es-why-badge-1">
                   <div style={{ fontFamily: "var(--font-serif)", fontSize: "2.8rem", fontWeight: 700, color: "var(--gold)", lineHeight: 1 }}>99%</div>
@@ -1427,9 +1413,6 @@ function HomePage() {
               {testimonials.map((t, i) => (
                 <div key={t.name} className={`es-testi-card ${i === 1 ? "featured" : ""}`}>
                   <div>
-                    <div className="es-testi-photo-wrap">
-                      <img src={t.image} alt={`${t.name} testimonial`} className="es-testi-photo" loading="lazy" />
-                    </div>
                     <div className="es-testi-quote-icon"><Quote /></div>
                     <p className="es-testi-text">{t.text}</p>
                   </div>

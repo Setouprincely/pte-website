@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
-import { GraduationCap, Mail, Instagram, Facebook, Twitter } from "lucide-react";
+import { GraduationCap, Phone, Instagram, Facebook, Twitter } from "lucide-react";
 import { waLink, WHATSAPP_DISPLAY_NUMBER } from "@/lib/whatsapp";
-import { CONTACT_EMAIL } from "@/lib/contact";
+import { CONTACT_PHONE_DISPLAY, CONTACT_PHONE_LINK } from "@/lib/contact";
 import whatsappIcon from "@/assets/icon.jpg";
 
 export function Footer() {
@@ -42,9 +42,9 @@ export function Footer() {
                 </a>
               </li>
               <li className="flex items-center gap-2">
-                <Mail className="h-4 w-4 text-gold" />
-                <a href={`mailto:${CONTACT_EMAIL}`} className="hover:text-gold">
-                  {CONTACT_EMAIL}
+                <Phone className="h-4 w-4 text-gold" />
+                <a href={CONTACT_PHONE_LINK} className="hover:text-gold">
+                  {CONTACT_PHONE_DISPLAY}
                 </a>
               </li>
             </ul>
