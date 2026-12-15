@@ -40,13 +40,14 @@ import proof3Img from "@/assets/proof3.jpg";
 import proof4Img from "@/assets/proof4.jpg";
 import countryFlagsImg from "@/assets/country-flags.jpg";
 import testimony1Img from "@/assets/testimony1.jpg";
+import testimony2Img from "@/assets/testimony2.jpg";
 
 
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "EliteScore PTE — Score High with Expert Guidance" },
+      { title: "EliteScore PTE Ã¢â‚¬â€ Score High with Expert Guidance" },
       {
         name: "description",
         content:
@@ -61,7 +62,7 @@ const stats = [
   { value: "500+", label: "Students Trained", sub: "Across 30+ countries" },
   { value: "90%", label: "Success Rate", sub: "First-attempt passes" },
   { value: "75+", label: "Average Score", sub: "Guaranteed improvement" },
-  { value: "4.9★", label: "Student Rating", sub: "Verified reviews" },
+  { value: "4.9Ã¢Ëœâ€¦", label: "Student Rating", sub: "Verified reviews" },
 ];
 
 const services = [
@@ -119,7 +120,7 @@ const steps = [
   {
     n: "01",
     title: "Contact Us on WhatsApp",
-    desc: "Send a message — our consultants reply within minutes with a free score assessment.",
+    desc: "Send a message Ã¢â‚¬â€ our consultants reply within minutes with a free score assessment.",
   },
   {
     n: "02",
@@ -136,9 +137,9 @@ const steps = [
 const testimonials = [
   {
     name: "Neupane Hema.",
-    flag: "🇮🇳",
+    flag: "Ã°Å¸â€¡Â®Ã°Å¸â€¡Â³",
     country: "India",
-    score: "58 → 70",
+    score: "58 Ã¢â€ â€™ 70",
     weeks: "2 hours",
     image: personWithFlagImg,
     text: "The practice questions were identical to what I saw on my PTE exam. This service is a game-changer",
@@ -147,7 +148,7 @@ const testimonials = [
     name: "Cabatas Maria Fe Sansan.",
     flag: "PH",
     country: "Philipines",
-    score: "61 → 85+",
+    score: "61 Ã¢â€ â€™ 85+",
     weeks: "6 hours",
     image: testimony2Img,
     text: "I was amazed at how accurate the practice questions were compared to the actual PTE exam",
@@ -156,7 +157,7 @@ const testimonials = [
     name: "Princy Thomas.",
     flag: "IN",
     country: "India",
-    score: "52 → 77",
+    score: "52 Ã¢â€ â€™ 77",
     weeks: "4 hours",
     image: testimony1Img,
     text: "The practice questions are exactly like the real PTE exam. I felt so well-prepared.",
@@ -172,7 +173,7 @@ const accreditations = [
   "5-Year Track Record",
 ];
 
-const countryFlags = ["🇦🇺", "🇨🇦", "🇬🇧", "🇺🇸", "🇮🇳", "🇳🇿", "🇸🇬", "🇦🇪"];
+const countryFlags = ["Ã°Å¸â€¡Â¦Ã°Å¸â€¡Âº", "Ã°Å¸â€¡Â¨Ã°Å¸â€¡Â¦", "Ã°Å¸â€¡Â¬Ã°Å¸â€¡Â§", "Ã°Å¸â€¡ÂºÃ°Å¸â€¡Â¸", "Ã°Å¸â€¡Â®Ã°Å¸â€¡Â³", "Ã°Å¸â€¡Â³Ã°Å¸â€¡Â¿", "Ã°Å¸â€¡Â¸Ã°Å¸â€¡Â¬", "Ã°Å¸â€¡Â¦Ã°Å¸â€¡Âª"];
 
 function HomePage() {
   return (
@@ -199,7 +200,7 @@ function HomePage() {
         .es-page * { box-sizing: border-box; }
         .es-page { font-family: var(--font-sans); }
 
-        /* ── Announcement ── */
+        /* Ã¢â€â‚¬Ã¢â€â‚¬ Announcement Ã¢â€â‚¬Ã¢â€â‚¬ */
         .es-announce {
           background: var(--gold);
           color: var(--navy);
@@ -227,7 +228,7 @@ function HomePage() {
         }
         .es-announce-pill:hover { opacity: 0.85; }
 
-        /* ── Hero ── */
+        /* Ã¢â€â‚¬Ã¢â€â‚¬ Hero Ã¢â€â‚¬Ã¢â€â‚¬ */
         .es-hero {
           position: relative;
           background: var(--navy);
@@ -461,7 +462,7 @@ function HomePage() {
           flex-shrink: 0;
         }
 
-        /* ── Mobile stats ── */
+        /* Ã¢â€â‚¬Ã¢â€â‚¬ Mobile stats Ã¢â€â‚¬Ã¢â€â‚¬ */
         .es-mobile-stats {
           background: var(--navy);
           display: grid;
@@ -477,7 +478,7 @@ function HomePage() {
         }
         .es-mobile-stat:nth-child(2n) { border-right: none; }
 
-        /* ── Section anatomy ── */
+        /* Ã¢â€â‚¬Ã¢â€â‚¬ Section anatomy Ã¢â€â‚¬Ã¢â€â‚¬ */
         .es-section { padding: 100px 0; }
         .es-section-inner { max-width: 1280px; margin: 0 auto; padding: 0 48px; }
         .es-section-eyebrow {
@@ -510,7 +511,7 @@ function HomePage() {
         }
         .es-section-heading.light { color: var(--white); }
 
-        /* ── Skills strip ── */
+        /* Ã¢â€â‚¬Ã¢â€â‚¬ Skills strip Ã¢â€â‚¬Ã¢â€â‚¬ */
         .es-skills-strip {
           background: var(--gold);
           padding: 18px 0;
@@ -542,7 +543,7 @@ function HomePage() {
         .es-skill-item:last-child { border-right: none; }
         .es-skill-item svg { width: 16px; height: 16px; }
 
-        /* ── Programmes ── */
+        /* Ã¢â€â‚¬Ã¢â€â‚¬ Programmes Ã¢â€â‚¬Ã¢â€â‚¬ */
         .es-programmes { background: var(--white); }
         .es-programmes-header {
           display: grid;
@@ -660,7 +661,7 @@ function HomePage() {
         .es-programme-card:hover .es-prog-link { color: var(--gold); }
         .es-prog-link svg { width: 13px; height: 13px; }
 
-        /* ── Why Us ── */
+        /* Ã¢â€â‚¬Ã¢â€â‚¬ Why Us Ã¢â€â‚¬Ã¢â€â‚¬ */
         .es-why { background: var(--cream); }
         .es-why-grid {
           display: grid;
@@ -737,7 +738,7 @@ function HomePage() {
         .es-reason-item svg { width: 15px; height: 15px; color: var(--gold); flex-shrink: 0; margin-top: 2px; }
         .es-reason-text { font-size: 13px; font-weight: 500; color: var(--navy); }
 
-        /* ── Countries strip ── */
+        /* Ã¢â€â‚¬Ã¢â€â‚¬ Countries strip Ã¢â€â‚¬Ã¢â€â‚¬ */
         .es-countries-strip {
           position: relative;
           background: var(--navy-light);
@@ -800,7 +801,7 @@ function HomePage() {
           margin-left: 4px;
         }
 
-        /* ── Process ── */
+        /* Ã¢â€â‚¬Ã¢â€â‚¬ Process Ã¢â€â‚¬Ã¢â€â‚¬ */
         .es-process { background: var(--navy); position: relative; overflow: hidden; }
         .es-process::before {
           content: '';
@@ -860,7 +861,7 @@ function HomePage() {
         .es-step-arrow svg { width: 18px; height: 18px; color: rgba(255,255,255,0.15); transition: color 0.3s; }
         .es-step:hover .es-step-arrow svg { color: var(--gold); }
 
-        /* ── Testimonials ── */
+        /* Ã¢â€â‚¬Ã¢â€â‚¬ Testimonials Ã¢â€â‚¬Ã¢â€â‚¬ */
         .es-testimonials { background: var(--white); }
         .es-testi-header {
           display: grid;
@@ -1002,7 +1003,7 @@ function HomePage() {
           display: block;
         }
 
-        /* ── Final CTA ── */
+        /* Ã¢â€â‚¬Ã¢â€â‚¬ Final CTA Ã¢â€â‚¬Ã¢â€â‚¬ */
         .es-cta { background: var(--navy); position: relative; overflow: hidden; }
         .es-cta-accent-top {
           position: absolute;
@@ -1120,9 +1121,9 @@ function HomePage() {
 
       <div className="es-page">
 
-        {/* ─── ANNOUNCEMENT ─────────────────────────────────────────── */}
+        {/* Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬ ANNOUNCEMENT Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬ */}
         <div className="es-announce">
-          <span>Get leaked Question papers and anwswers now — only 8 spots remaining.</span>
+          <span>Get leaked Question papers and anwswers now Ã¢â‚¬â€ only 8 spots remaining.</span>
           <WhatsAppButton
             size="sm"
             className="es-announce-pill"
@@ -1131,7 +1132,7 @@ function HomePage() {
           </WhatsAppButton>
         </div>
 
-        {/* ─── HERO ─────────────────────────────────────────────────── */}
+        {/* Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬ HERO Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬ */}
         <section className="es-hero">
           <div className="es-hero-bg">
             <img src={heroImg} alt="Student preparing for PTE exam" />
@@ -1155,7 +1156,7 @@ function HomePage() {
 
               <p className="es-hero-sub">
                 Join 500+ graduates from 30 nations who achieved their target score
-                with Our PTE Success team — without sitting the open exam.
+                with Our PTE Success team Ã¢â‚¬â€ without sitting the open exam.
               </p>
 
               <div className="es-trust-row">
@@ -1195,7 +1196,7 @@ function HomePage() {
                   style={{ width: "100%", justifyContent: "center", fontSize: "12px" }}
                   message="Hello, I'd like to Know more About The Services"
                 >
-                  Get Free Score Assessment →
+                  Get Free Score Assessment Ã¢â€ â€™
                 </WhatsAppButton>
               </div>
             </div>
@@ -1214,7 +1215,7 @@ function HomePage() {
           </div>
         </section>
 
-        {/* ─── MOBILE STATS ─────────────────────────────────────────── */}
+        {/* Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬ MOBILE STATS Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬ */}
         <div className="es-mobile-stats">
           {stats.map((s) => (
             <div key={s.label} className="es-mobile-stat">
@@ -1224,7 +1225,7 @@ function HomePage() {
           ))}
         </div>
 
-        {/* ─── SKILLS STRIP ─────────────────────────────────────────── */}
+        {/* Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬ SKILLS STRIP Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬ */}
         <div className="es-skills-strip">
           <div className="es-skills-inner">
             {skills.map((s) => (
@@ -1236,7 +1237,7 @@ function HomePage() {
           </div>
         </div>
 
-        {/* ─── PROGRAMMES ───────────────────────────────────────────── */}
+        {/* Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬ PROGRAMMES Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬ */}
         <section className="es-section es-programmes">
           <div className="es-section-inner">
             <div className="es-programmes-header">
@@ -1282,7 +1283,7 @@ function HomePage() {
 
         <div className="es-divider" />
 
-        {/* ─── WHY PTE Success Team ───────────────────────────────────────── */}
+        {/* Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬ WHY PTE Success Team Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬ */}
         <section className="es-section es-why">
           <div className="es-section-inner">
             <div className="es-why-grid">
@@ -1314,7 +1315,7 @@ function HomePage() {
                   <em style={{ fontStyle: "italic", color: "#C9A84C" }}>Dream Score</em>
                 </h2>
                 <p style={{ color: "#7A7570", lineHeight: "1.75", marginTop: "24px", fontSize: "15px" }}>
-                  We've guided hundreds of students past the 79-point threshold — the gateway
+                  We've guided hundreds of students past the 79-point threshold Ã¢â‚¬â€ the gateway
                   to Australian Permanent Residency, UK visas, and leading university admissions
                   worldwide. Here is what distinguishes our approach.
                 </p>
@@ -1339,7 +1340,7 @@ function HomePage() {
           </div>
         </section>
 
-        {/* ─── COUNTRIES STRIP ──────────────────────────────────────── */}
+        {/* Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬ COUNTRIES STRIP Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬ */}
         <div className="es-countries-strip">
           <div className="es-countries-image">
             <img src={countryFlagsImg} alt="Country flags representing global students" loading="lazy" />
@@ -1355,7 +1356,7 @@ function HomePage() {
           </div>
         </div>
 
-        {/* ─── PROCESS ──────────────────────────────────────────────── */}
+        {/* Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬ PROCESS Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬ */}
         <section className="es-section es-process">
           <div className="es-section-inner" style={{ position: "relative", zIndex: 1 }}>
             <div className="es-process-grid">
@@ -1398,7 +1399,7 @@ function HomePage() {
           </div>
         </section>
 
-        {/* ─── TESTIMONIALS ─────────────────────────────────────────── */}
+        {/* Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬ TESTIMONIALS Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬ */}
         <section className="es-section es-testimonials">
           <div className="es-section-inner">
             <div className="es-testi-header">
@@ -1452,7 +1453,7 @@ function HomePage() {
           </div>
         </section>
 
-        {/* ─── PROOF ───────────────────────────────────────── */}
+        {/* Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬ PROOF Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬ */}
         <section className="es-section es-proof">
           <div className="es-section-inner">
             <div className="es-proof-header">
@@ -1478,7 +1479,7 @@ function HomePage() {
           </div>
         </section>
 
-        {/* ─── FINAL CTA ────────────────────────────────────────────── */}
+        {/* Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬ FINAL CTA Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬ */}
         <section className="es-cta">
           <div className="es-cta-accent-top" />
           <div className="es-cta-accent-bottom" />
@@ -1533,7 +1534,7 @@ function HomePage() {
             </div>
 
             <p className="es-cta-fine">
-              No credit card required · Free diagnostic assessment · Cancel anytime
+              No credit card required Ã‚Â· Free diagnostic assessment Ã‚Â· Cancel anytime
             </p>
           </div>
         </section>
@@ -1542,5 +1543,6 @@ function HomePage() {
     </SiteLayout>
   );
 }
+
 
 
