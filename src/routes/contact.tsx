@@ -1,10 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
-import { MessageCircle, Phone, Clock, Globe, ArrowUpRight } from "lucide-react";
+import { MessageCircle, Mail, Clock, Globe, ArrowUpRight } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { WHATSAPP_DISPLAY_NUMBER } from "@/lib/whatsapp";
-import { CONTACT_PHONE_DISPLAY, CONTACT_PHONE_LINK } from "@/lib/contact";
+import { CONTACT_EMAIL } from "@/lib/contact";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
@@ -57,13 +57,13 @@ const channels = [
   },
   {
     index: "02",
-    icon: Phone,
-    title: "Phone",
-    subtitle: "Call our team",
+    icon: Mail,
+    title: "Electronic Mail",
+    subtitle: "Formal enquiries",
     description:
-      "Call our team directly for program enquiries, partnerships, or group enrollment.",
-    cta: CONTACT_PHONE_DISPLAY,
-    href: CONTACT_PHONE_LINK,
+      "For detailed program enquiries, institutional partnerships, or group enrollment requests.",
+    cta: CONTACT_EMAIL,
+    href: `mailto:${CONTACT_EMAIL}`,
   },
   {
     index: "03",
@@ -687,9 +687,9 @@ function ContactPage() {
             <WhatsAppButton size="md" message="Hello, I want to start PTE preparation">
               Chat with a Consultant
             </WhatsAppButton>
-            <a href={CONTACT_PHONE_LINK} className="header-email-link">
-              <Phone style={{ width: 14, height: 14 }} />
-              {CONTACT_PHONE_DISPLAY}
+            <a href={`mailto:${CONTACT_EMAIL}`} className="header-email-link">
+              <Mail style={{ width: 14, height: 14 }} />
+              {CONTACT_EMAIL}
             </a>
           </div>
         </div>
@@ -763,9 +763,9 @@ function ContactPage() {
           <WhatsAppButton size="lg" message="Hello, I want to start PTE preparation">
             Chat with a Consultant Now
           </WhatsAppButton>
-          <a href={CONTACT_PHONE_LINK} className="cta-email-link">
-            <Phone style={{ width: 14, height: 14 }} />
-            {CONTACT_PHONE_DISPLAY}
+          <a href={`mailto:${CONTACT_EMAIL}`} className="cta-email-link">
+            <Mail style={{ width: 14, height: 14 }} />
+            {CONTACT_EMAIL}
           </a>
         </div>
       </section>

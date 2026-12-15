@@ -1,2 +1,0 @@
-export const CONTACT_PHONE_DISPLAY = "+61 2 7988 9231";
-export const CONTACT_PHONE_LINK = "tel:+61279889231";
