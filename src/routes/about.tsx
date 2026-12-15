@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { Award, Heart, ShieldCheck, Sparkles, ArrowRight, Users, TrendingUp, Globe } from "lucide-react";
-import immigrationImg from "@/assets/flagg.jpg";
+import immigrationImg from "@/assets/country-flags.jpg";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -696,3 +696,4 @@ function AboutPage() {
     </SiteLayout>
   );
 }
+
